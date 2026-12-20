@@ -1,0 +1,18 @@
+{
+	"songs": [
+		["My Song", "dad", [146, 113, 253]]
+	],
+
+	"weekCharacters": ["dad", "bf", "gf"],
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"storyName": "My Week",
+	"weekName": "My Week",
+	"freeplayColor": [146, 113, 253],
+
+	"startUnlocked": true,
+	"hiddenUntilUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false,
+	"difficulties": "Normal"
+}

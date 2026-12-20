@@ -1,0 +1,7 @@
+{
+	"name": "My Mod",
+	"description": "A starter Psych Engine mod with one week, one song and a custom minimal HUD.",
+	"color": [49, 176, 209],
+	"restart": false,
+	"runsGlobally": false
+}
