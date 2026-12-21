@@ -945,7 +945,7 @@
 		],
 		"events": [],
 		"bpm": 140,
-		"needsVoices": false,
+		"needsVoices": true,
 		"speed": 2.4,
 		"player1": "bf",
 		"player2": "opponent",
